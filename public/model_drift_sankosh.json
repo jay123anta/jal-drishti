@@ -1,40 +1,10 @@
 {
- "generated_at": "2026-12-05T04:44:48Z",
+ "generated_at": "2026-12-05T06:45:04Z",
  "basin": "sankosh",
  "model": "model-v0-sankosh",
- "inputs": {
-  "q_today_m3s": {
-   "value": 186.93,
-   "class": "OBSERVED",
-   "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-05T04:44:48Z",
-   "seasonal_status": "extreme",
-   "seasonal_percentile": 0.003,
-   "monsoon_status": "out-of-range",
-   "monsoon_percentile": 0.0
-  },
-  "catchment_rain_24h_mm": {
-   "value": 0.0,
-   "class": "OBSERVED",
-   "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 sankosh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-05T04:44:48Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.425,
-   "monsoon_status": "out-of-range",
-   "monsoon_percentile": 0.0
-  },
-  "catchment_rain_48h_mm": {
-   "value": 0.0,
-   "class": "OBSERVED",
-   "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 sankosh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-05T04:44:48Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.331,
-   "monsoon_status": "out-of-range",
-   "monsoon_percentile": 0.0
-  }
- },
- "overall": "extreme",
+ "inputs": {},
+ "overall": "degraded",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
- "note": "drift never changes a colour; it flags extrapolation in the Technical view"
+ "note": "drift never changes a colour; it flags extrapolation in the Technical view",
+ "error": "model_forecast_sankosh.json missing or degraded - no live inputs to compare"
 }
