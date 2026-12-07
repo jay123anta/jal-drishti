@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-06T13:53:20Z",
+ "generated_at": "2026-12-07T06:42:14Z",
  "basin": "jiabharali",
  "model": "model-v0-jiabharali",
  "inputs": {
   "q_today_m3s": {
-   "value": 225.46,
+   "value": 223.91,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-06T13:53:20Z",
+   "retrieved_at": "2026-12-07T06:42:14Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.053,
+   "seasonal_percentile": 0.056,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 1.7,
+   "value": 9.1,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 jiabharali catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-06T13:53:20Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.839,
+   "retrieved_at": "2026-12-07T06:42:14Z",
+   "seasonal_status": "extreme",
+   "seasonal_percentile": 0.991,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.061
+   "monsoon_percentile": 0.379
   },
   "catchment_rain_48h_mm": {
-   "value": 2.2,
+   "value": 10.0,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 jiabharali catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-06T13:53:20Z",
+   "retrieved_at": "2026-12-07T06:42:14Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.745,
+   "seasonal_percentile": 0.956,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.019
+   "monsoon_percentile": 0.173
   }
  },
- "overall": "in-range",
+ "overall": "extreme",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
  "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
