@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:42:25Z",
+ "generated_at": "2026-12-07T09:42:03Z",
  "basin": "bputra_dibrugarh",
  "model": "model-v0-bputra_dibrugarh",
  "inputs": {
@@ -7,34 +7,34 @@
    "value": 1643.37,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-07T06:42:25Z",
+   "retrieved_at": "2026-12-07T09:42:03Z",
    "seasonal_status": "in-range",
    "seasonal_percentile": 0.117,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 25.9,
+   "value": 29.5,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 bputra_dibrugarh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-07T06:42:25Z",
+   "retrieved_at": "2026-12-07T09:42:03Z",
+   "seasonal_status": "out-of-range",
+   "seasonal_percentile": 1.0,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.789
+  },
+  "catchment_rain_48h_mm": {
+   "value": 32.6,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 bputra_dibrugarh catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-07T09:42:03Z",
    "seasonal_status": "extreme",
    "seasonal_percentile": 0.997,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.762
-  },
-  "catchment_rain_48h_mm": {
-   "value": 27.3,
-   "class": "OBSERVED",
-   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 bputra_dibrugarh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-07T06:42:25Z",
-   "seasonal_status": "extreme",
-   "seasonal_percentile": 0.994,
-   "monsoon_status": "in-range",
-   "monsoon_percentile": 0.56
+   "monsoon_percentile": 0.62
   }
  },
- "overall": "extreme",
+ "overall": "out-of-range",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
  "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
