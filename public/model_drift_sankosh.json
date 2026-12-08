@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-07T15:46:46Z",
+ "generated_at": "2026-12-08T04:44:22Z",
  "basin": "sankosh",
  "model": "model-v0-sankosh",
  "inputs": {
   "q_today_m3s": {
-   "value": 185.21,
+   "value": 201.77,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-07T15:46:46Z",
-   "seasonal_status": "extreme",
-   "seasonal_percentile": 0.006,
+   "retrieved_at": "2026-12-08T04:44:22Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.038,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 14.1,
+   "value": 12.1,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 sankosh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-07T15:46:46Z",
+   "retrieved_at": "2026-12-08T04:44:22Z",
    "seasonal_status": "in-range",
    "seasonal_percentile": 0.985,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.616
+   "monsoon_percentile": 0.557
   },
   "catchment_rain_48h_mm": {
-   "value": 20.5,
+   "value": 26.5,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 sankosh catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-07T15:46:46Z",
+   "retrieved_at": "2026-12-08T04:44:22Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.982,
+   "seasonal_percentile": 0.985,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.461
+   "monsoon_percentile": 0.57
   }
  },
- "overall": "extreme",
+ "overall": "in-range",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
  "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
