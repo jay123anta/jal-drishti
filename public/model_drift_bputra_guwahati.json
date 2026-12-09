@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-08T18:46:21Z",
+ "generated_at": "2026-12-09T04:42:05Z",
  "basin": "bputra_guwahati",
  "model": "model-v0-bputra_guwahati",
  "inputs": {
   "q_today_m3s": {
-   "value": 2587.21,
+   "value": 2641.41,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-08T18:46:21Z",
+   "retrieved_at": "2026-12-09T04:42:05Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.038,
+   "seasonal_percentile": 0.076,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 0.3,
+   "value": 0.6,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 bputra_guwahati catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-08T18:46:21Z",
+   "retrieved_at": "2026-12-09T04:42:05Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.859,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.028
+  },
+  "catchment_rain_48h_mm": {
+   "value": 0.8,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 bputra_guwahati catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-09T04:42:05Z",
    "seasonal_status": "in-range",
    "seasonal_percentile": 0.806,
    "monsoon_status": "extreme",
-   "monsoon_percentile": 0.01
-  },
-  "catchment_rain_48h_mm": {
-   "value": 0.5,
-   "class": "OBSERVED",
-   "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 bputra_guwahati catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-08T18:46:21Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.745,
-   "monsoon_status": "extreme",
-   "monsoon_percentile": 0.001
+   "monsoon_percentile": 0.005
   }
  },
  "overall": "in-range",
