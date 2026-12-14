@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-13T15:42:53Z",
+ "generated_at": "2026-12-14T06:44:58Z",
  "basin": "beki",
  "model": "model-v0-beki",
  "inputs": {
   "q_today_m3s": {
-   "value": 257.82,
+   "value": 281.49,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-13T15:42:53Z",
+   "retrieved_at": "2026-12-14T06:44:58Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.026,
+   "seasonal_percentile": 0.232,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 5.8,
+   "value": 10.6,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 beki catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-13T15:42:53Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.968,
+   "retrieved_at": "2026-12-14T06:44:58Z",
+   "seasonal_status": "extreme",
+   "seasonal_percentile": 0.994,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.246
+   "monsoon_percentile": 0.445
   },
   "catchment_rain_48h_mm": {
-   "value": 8.1,
+   "value": 13.7,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 beki catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-13T15:42:53Z",
+   "retrieved_at": "2026-12-14T06:44:58Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.938,
+   "seasonal_percentile": 0.977,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.125
+   "monsoon_percentile": 0.244
   }
  },
- "overall": "in-range",
+ "overall": "extreme",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
  "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }

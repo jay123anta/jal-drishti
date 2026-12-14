@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-13T15:42:46Z",
+ "generated_at": "2026-12-14T06:44:45Z",
  "basin": "kopili",
  "model": "model-v0-kopili",
  "inputs": {
   "q_today_m3s": {
-   "value": 69.15,
+   "value": 125.18,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-13T15:42:46Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.903,
-   "monsoon_status": "extreme",
-   "monsoon_percentile": 0.007
+   "retrieved_at": "2026-12-14T06:44:45Z",
+   "seasonal_status": "extreme",
+   "seasonal_percentile": 0.994,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.019
   },
   "catchment_rain_24h_mm": {
-   "value": 5.0,
+   "value": 5.5,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kopili catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-13T15:42:46Z",
+   "retrieved_at": "2026-12-14T06:44:45Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.974,
+   "seasonal_percentile": 0.977,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.285
+   "monsoon_percentile": 0.314
   },
   "catchment_rain_48h_mm": {
-   "value": 5.2,
+   "value": 6.1,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kopili catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-13T15:42:46Z",
+   "retrieved_at": "2026-12-14T06:44:45Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.944,
+   "seasonal_percentile": 0.95,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.069
+   "monsoon_percentile": 0.099
   }
  },
- "overall": "in-range",
+ "overall": "extreme",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
  "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
