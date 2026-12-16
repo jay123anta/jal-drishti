@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-15T05:14:08Z",
+ "generated_at": "2026-12-16T15:10:11Z",
  "basin": "kushiyara",
  "model": "model-v0-kushiyara",
  "inputs": {
   "q_today_m3s": {
-   "value": 513.04,
+   "value": 519.0,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-15T05:14:08Z",
+   "retrieved_at": "2026-12-16T15:10:11Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.109,
+   "seasonal_percentile": 0.144,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.031
+   "monsoon_percentile": 0.032
   },
   "catchment_rain_24h_mm": {
-   "value": 2.3,
+   "value": 0.0,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kushiyara catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-15T05:14:08Z",
+   "retrieved_at": "2026-12-16T15:10:11Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.935,
-   "monsoon_status": "in-range",
-   "monsoon_percentile": 0.078
+   "seasonal_percentile": 0.642,
+   "monsoon_status": "out-of-range",
+   "monsoon_percentile": 0.0
   },
   "catchment_rain_48h_mm": {
-   "value": 17.2,
+   "value": 1.2,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kushiyara catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-15T05:14:08Z",
+   "retrieved_at": "2026-12-16T15:10:11Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.974,
-   "monsoon_status": "in-range",
-   "monsoon_percentile": 0.449
+   "seasonal_percentile": 0.877,
+   "monsoon_status": "extreme",
+   "monsoon_percentile": 0.004
   }
  },
  "overall": "in-range",

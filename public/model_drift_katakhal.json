@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-15T05:14:04Z",
+ "generated_at": "2026-12-16T15:10:05Z",
  "basin": "katakhal",
  "model": "model-v0-katakhal",
  "inputs": {
   "q_today_m3s": {
-   "value": 97.4,
+   "value": 100.62,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2026-12-15T05:14:04Z",
+   "retrieved_at": "2026-12-16T15:10:05Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.584,
+   "seasonal_percentile": 0.669,
    "monsoon_status": "in-range",
-   "monsoon_percentile": 0.148
+   "monsoon_percentile": 0.165
   },
   "catchment_rain_24h_mm": {
-   "value": 2.7,
+   "value": 0.0,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 katakhal catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-15T05:14:04Z",
+   "retrieved_at": "2026-12-16T15:10:05Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.947,
-   "monsoon_status": "in-range",
-   "monsoon_percentile": 0.154
+   "seasonal_percentile": 0.786,
+   "monsoon_status": "extreme",
+   "monsoon_percentile": 0.003
   },
   "catchment_rain_48h_mm": {
-   "value": 17.5,
+   "value": 0.8,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 4 katakhal catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2026-12-15T05:14:04Z",
+   "retrieved_at": "2026-12-16T15:10:05Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.977,
-   "monsoon_status": "in-range",
-   "monsoon_percentile": 0.511
+   "seasonal_percentile": 0.862,
+   "monsoon_status": "extreme",
+   "monsoon_percentile": 0.006
   }
  },
  "overall": "in-range",
