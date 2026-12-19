@@ -1,10 +1,40 @@
 {
- "generated_at": "2026-12-18T16:28:01Z",
+ "generated_at": "2026-12-19T06:43:06Z",
  "basin": "kushiyara",
  "model": "model-v0-kushiyara",
- "inputs": {},
- "overall": "degraded",
+ "inputs": {
+  "q_today_m3s": {
+   "value": 491.04,
+   "class": "OBSERVED",
+   "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
+   "retrieved_at": "2026-12-19T06:43:06Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.069,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.026
+  },
+  "catchment_rain_24h_mm": {
+   "value": 0.0,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kushiyara catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-19T06:43:06Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.643,
+   "monsoon_status": "out-of-range",
+   "monsoon_percentile": 0.0
+  },
+  "catchment_rain_48h_mm": {
+   "value": 0.0,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 kushiyara catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-19T06:43:06Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.533,
+   "monsoon_status": "out-of-range",
+   "monsoon_percentile": 0.0
+  }
+ },
+ "overall": "in-range",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
- "note": "drift never changes a colour; it flags extrapolation in the Technical view",
- "error": "model_forecast_kushiyara.json missing or degraded - no live inputs to compare"
+ "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
