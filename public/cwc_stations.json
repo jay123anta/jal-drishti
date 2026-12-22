@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-22T06:36:36Z",
+ "generated_at": "2026-12-22T15:55:48Z",
  "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in)",
  "attribution": "Data: Central Water Commission, Ministry of Jal Shakti, Government of India (public flood dissemination). Levels are official gauge readings; forecasts are CWC's.",
  "fetch_policy": "fetched at most every 3 h (portal update cadence); documented project rules",
- "last_fetch_at": "2026-12-22T06:36:36Z",
- "degraded_stations": [],
+ "last_fetch_at": "2026-12-22T15:55:48Z",
+ "degraded_stations": [
+  "GOLAGHAT"
+ ],
  "archive_health": {
   "stations_with_gaps": [
    "SIVASAGAR",
@@ -17,7 +19,6 @@
    "GUWAHATI(D.C.COURT)",
    "BEKI ROAD BRIDGE",
    "ANNAPURNA GHAT",
-   "GOLAGHAT",
    "BADATIGHAT",
    "CHOULDHOWAGHAT",
    "MANAS N H CROSSING",
@@ -44,21 +45,21 @@
     "value": 91.4,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 92.4,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 94.68,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -66,7 +67,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -75,7 +76,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -84,14 +85,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -99,15 +100,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 87.01,
+    "value": 87.02,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -116,7 +117,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 91.4
    },
    "archive": {
@@ -144,21 +145,21 @@
     "value": 93.46,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 94.46,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 96.6,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -166,7 +167,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -175,7 +176,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -184,14 +185,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -199,15 +200,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 88.33,
+    "value": 88.31,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -216,7 +217,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 93.46
    },
    "archive": {
@@ -244,21 +245,21 @@
     "value": 59.5,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 60.5,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 62.2,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -266,7 +267,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -275,7 +276,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -284,14 +285,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -299,15 +300,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 54.4,
+    "value": 54.25,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -316,7 +317,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 59.5
    },
    "archive": {
@@ -344,21 +345,21 @@
     "value": 55.0,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 56.0,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 58.09,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -366,7 +367,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -375,7 +376,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -384,14 +385,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -399,15 +400,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 48.88,
+    "value": 48.74,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -416,7 +417,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 55.0
    },
    "archive": {
@@ -444,21 +445,21 @@
     "value": 77.5,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 78.5,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 78.5,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -466,7 +467,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -475,7 +476,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -484,14 +485,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -499,15 +500,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 75.62,
+    "value": 75.63,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -516,7 +517,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 77.5
    },
    "archive": {
@@ -544,21 +545,21 @@
     "value": 104.7,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 105.7,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 106.48,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -566,7 +567,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -575,7 +576,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -584,14 +585,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -599,15 +600,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 102.54,
+    "value": 102.43,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -616,7 +617,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 104.7
    },
    "archive": {
@@ -644,21 +645,21 @@
     "value": 64.23,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 65.23,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 66.59,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -666,7 +667,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -675,7 +676,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -684,14 +685,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -699,15 +700,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 59.39,
+    "value": 59.32,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -716,7 +717,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 64.23
    },
    "archive": {
@@ -744,21 +745,21 @@
     "value": 48.68,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 49.68,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 51.46,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -766,7 +767,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -775,7 +776,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -784,14 +785,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -799,15 +800,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 41.9,
+    "value": 41.86,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -816,7 +817,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 48.68
    },
    "archive": {
@@ -844,21 +845,21 @@
     "value": 44.1,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 45.1,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 46.2,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -866,7 +867,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -875,7 +876,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -884,14 +885,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -899,15 +900,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 42.33,
+    "value": 42.32,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -916,7 +917,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 44.1
    },
    "archive": {
@@ -944,21 +945,21 @@
     "value": 18.83,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 19.83,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 21.84,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -966,7 +967,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -975,7 +976,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -984,14 +985,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -999,15 +1000,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 9.8,
+    "value": 9.76,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1016,7 +1017,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 18.83
    },
    "archive": {
@@ -1128,9 +1129,9 @@
     "longest_gap_h": 60,
     "span_hours": 1587
    },
-   "degraded": false,
-   "stale": false,
-   "error": null
+   "degraded": true,
+   "stale": true,
+   "error": "GET /Timeseries/GOLAGHAT-W.txt failed after 3 attempts: HTTPSConnectionPool(host='aff.india-water.gov.in', port=443): Max retries exceeded with url: /Timeseries/GOLAGHAT-W.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000249CF21F800>, 'Connection to aff.india-water.gov.in timed out. (connect timeout=60)'))"
   },
   {
    "aff_station": "BADATIGHAT",
@@ -1144,21 +1145,21 @@
     "value": 81.53,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 82.53,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 86.21,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1166,7 +1167,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1175,7 +1176,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1184,14 +1185,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1199,7 +1200,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1207,7 +1208,7 @@
     "value": 78.03,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1216,7 +1217,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 81.53
    },
    "archive": {
@@ -1244,21 +1245,21 @@
     "value": 99.43,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 100.43,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 101.31,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1266,7 +1267,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1275,7 +1276,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1284,14 +1285,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1299,7 +1300,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1307,7 +1308,7 @@
     "value": 91.87,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1316,7 +1317,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 99.43
    },
    "archive": {
@@ -1344,21 +1345,21 @@
     "value": 47.81,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 48.42,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 50.08,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1366,7 +1367,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1375,7 +1376,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1384,14 +1385,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1399,15 +1400,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 45.44,
+    "value": 45.45,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1416,7 +1417,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 47.81
    },
    "archive": {
@@ -1444,21 +1445,21 @@
     "value": 93.42,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 94.42,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 95.92,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1466,7 +1467,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1475,7 +1476,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1484,14 +1485,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1499,15 +1500,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 92.55,
+    "value": 92.56,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1516,7 +1517,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 93.42
    },
    "archive": {
@@ -1544,21 +1545,21 @@
     "value": 19.27,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 20.27,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 22.81,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1566,7 +1567,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1575,7 +1576,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1584,14 +1585,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1599,15 +1600,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 12.29,
+    "value": 12.2,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1616,7 +1617,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 19.27
    },
    "archive": {
@@ -1644,21 +1645,21 @@
     "value": 28.94,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 29.94,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 30.95,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1666,7 +1667,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1675,7 +1676,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1684,14 +1685,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1699,15 +1700,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 26.35,
+    "value": 26.37,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1716,7 +1717,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 28.94
    },
    "archive": {
@@ -1744,21 +1745,21 @@
     "value": 77.42,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 78.42,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 80.16,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1766,7 +1767,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1775,7 +1776,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1784,14 +1785,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1799,15 +1800,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 74.87,
+    "value": 74.88,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1816,7 +1817,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 77.42
    },
    "archive": {
@@ -1844,21 +1845,21 @@
     "value": 13.94,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 14.94,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 16.57,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1866,7 +1867,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1875,7 +1876,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1884,14 +1885,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1899,15 +1900,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 5.54,
+    "value": 5.55,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -1916,7 +1917,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 13.94
    },
    "archive": {
@@ -1944,21 +1945,21 @@
     "value": 15.85,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "danger_level_m": {
     "value": 16.85,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "hfl_m": {
     "value": 18.48,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - official warning/danger/HFL marks (station metadata, unclassified per National Water Data Policy 4.2.3)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "note": "highest flood level on record"
    },
@@ -1966,7 +1967,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - WIMS hourly observed water level (gauge telemetry)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "observed_at_ist": null,
     "observed_at_utc": null
@@ -1975,7 +1976,7 @@
     "value": null,
     "class": "OBSERVED",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - CWC-derived discharge (reference only; rating curves are classified)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m3/s",
     "note": "reference only, CWC-derived"
    },
@@ -1984,14 +1985,14 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived: official warning level minus latest observed level",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m"
    },
    "observed_trend_now": {
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~6 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
@@ -1999,15 +2000,15 @@
     "value": null,
     "class": "OBSERVED",
     "source": "derived from this project's archive of CWC observed levels (latest reading vs the reading ~24 h earlier)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "delta_m": null,
     "compared_with_utc": null
    },
    "cwc_forecast_peak_m": {
-    "value": 7.32,
+    "value": 7.28,
     "class": "FORECAST",
     "source": "Central Water Commission (CWC), Ministry of Jal Shakti - Advisory Flood Forecast public dissemination portal (aff.india-water.gov.in) - AFF 7-day model forecast level (CWC's own forecast, updated 3-hourly)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "unit": "m",
     "issued_at_ist": "2026-12-22 09:00:00",
     "peak_at_ist": "2026-12-22 10:00:00"
@@ -2016,7 +2017,7 @@
     "value": null,
     "class": "FORECAST",
     "source": "derived by this project: first point in the CWC 7-day forecast series at or above the CWC warning mark (the crossing time is not published by CWC; the series and the mark are)",
-    "retrieved_at": "2026-12-22T06:36:36Z",
+    "retrieved_at": "2026-12-22T15:55:48Z",
     "warning_level_m": 15.85
    },
    "archive": {
