@@ -1,10 +1,40 @@
 {
- "generated_at": "2026-12-29T09:43:58Z",
+ "generated_at": "2026-12-29T15:44:29Z",
  "basin": "manas",
  "model": "model-v0-manas",
- "inputs": {},
- "overall": "degraded",
+ "inputs": {
+  "q_today_m3s": {
+   "value": 255.45,
+   "class": "OBSERVED",
+   "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
+   "retrieved_at": "2026-12-29T15:44:29Z",
+   "seasonal_status": "out-of-range",
+   "seasonal_percentile": 1.0,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.151
+  },
+  "catchment_rain_24h_mm": {
+   "value": 0.4,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 5 manas catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-29T15:44:29Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.556,
+   "monsoon_status": "extreme",
+   "monsoon_percentile": 0.006
+  },
+  "catchment_rain_48h_mm": {
+   "value": 0.4,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 5 manas catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2026-12-29T15:44:29Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.407,
+   "monsoon_status": "out-of-range",
+   "monsoon_percentile": 0.0
+  }
+ },
+ "overall": "out-of-range",
  "reference": "2015-2025 GloFAS/ERA5-family history; seasonal = same day-of-year +/- 15 d across years; monsoon = Jun-Sep all years",
- "note": "drift never changes a colour; it flags extrapolation in the Technical view",
- "error": "model_forecast_manas.json missing or degraded - no live inputs to compare"
+ "note": "drift never changes a colour; it flags extrapolation in the Technical view"
 }
