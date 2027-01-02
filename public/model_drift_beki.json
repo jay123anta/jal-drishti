@@ -1,37 +1,37 @@
 {
- "generated_at": "2027-01-01T09:42:55Z",
+ "generated_at": "2027-01-02T06:53:18Z",
  "basin": "beki",
  "model": "model-v0-beki",
  "inputs": {
   "q_today_m3s": {
-   "value": 260.22,
+   "value": 255.45,
    "class": "OBSERVED",
    "source": "GloFAS v4 consolidated reanalysis via Open-Meteo Flood API (model reanalysis, NOT a gauge reading)",
-   "retrieved_at": "2027-01-01T09:42:55Z",
+   "retrieved_at": "2027-01-02T06:53:18Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.45,
+   "seasonal_percentile": 0.375,
    "monsoon_status": "out-of-range",
    "monsoon_percentile": 0.0
   },
   "catchment_rain_24h_mm": {
-   "value": 0.1,
-   "class": "OBSERVED",
-   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 beki catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2027-01-01T09:42:55Z",
-   "seasonal_status": "in-range",
-   "seasonal_percentile": 0.411,
-   "monsoon_status": "extreme",
-   "monsoon_percentile": 0.001
-  },
-  "catchment_rain_48h_mm": {
    "value": 0.8,
    "class": "OBSERVED",
    "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 beki catchment cells (CATCHMENT.md)",
-   "retrieved_at": "2027-01-01T09:42:55Z",
+   "retrieved_at": "2027-01-02T06:53:18Z",
    "seasonal_status": "in-range",
-   "seasonal_percentile": 0.443,
+   "seasonal_percentile": 0.616,
+   "monsoon_status": "in-range",
+   "monsoon_percentile": 0.025
+  },
+  "catchment_rain_48h_mm": {
+   "value": 1.1,
+   "class": "OBSERVED",
+   "source": "Open-Meteo forecast product past hours (model analysis), mean of 6 beki catchment cells (CATCHMENT.md)",
+   "retrieved_at": "2027-01-02T06:53:18Z",
+   "seasonal_status": "in-range",
+   "seasonal_percentile": 0.506,
    "monsoon_status": "extreme",
-   "monsoon_percentile": 0.004
+   "monsoon_percentile": 0.007
   }
  },
  "overall": "in-range",
